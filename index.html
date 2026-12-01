@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>10 months eiei</title>
+<meta name="description" content="💗">
+<meta property="og:title" content="10 months eiei 💗">
+<meta property="og:description" content="💗">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aunging2.github.io/10-month/">
+
+<style>
+body {
+    background: #fff0f5;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: #c75b80;
+    padding: 30px 15px;
+}
+
+h1 {
+    font-size: 35px;
+}
+
+.heart {
+    font-size: 40px;
+    animation: beat 1s infinite;
+}
+
+@keyframes beat {
+    50% { transform: scale(1.4); }
+}
+
+.envelope {
+    font-size: 90px;
+    cursor: pointer;
+    animation: float 2s infinite;
+}
+
+@keyframes float {
+    50% { transform: translateY(-10px); }
+}
+
+.box {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    max-width: 350px;
+    margin: 30px auto;
+    box-shadow: 0 5px 20px #e8b5c5;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid pink;
+    border-radius: 10px;
+    text-align: center;
+}
+
+button {
+    background: #e879a0;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+
+img {
+    width: 200px;
+    border-radius: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Happy wan khob rob 10 month 💗</h1>
+<p>กรุณาอัดคลิปด้วย อิอิ</p>
+
+<div class="heart">❤️</div>
+
+<div class="box">
+
+    <h2>ถึงแฟนสุดหล่อของเค้า 💌</h2>
+
+    <div class="envelope" onclick="openLetter()">
+        💌
+    </div>
+
+    <div id="passwordBox" class="hidden">
+
+        <p>🔐รหัสผ่านเพื่อพบกับความตื่นเต้น</p>
+
+        <input type="password" id="password"
+        placeholder="ใส่รหัสลับ">
+
+        <br><br>
+
+        <button onclick="checkPassword()">
+            เปิดได้กั้บบ 💗
+        </button>
+
+        <p id="error"></p>
+
+    </div>
+
+    <div id="letter" class="hidden">
+
+        <h2>จากคนที่รักเกียร์ที่สุด ❤️</h2>
+
+        <img src="c:\Users\lowli\OneDrive\Desktop\10\photo.jpg">
+
+        <p>
+        ขอบคุณที่เข้ามาเป็นของขวัญให้เค้าได้รักเธอมากขนาดนี้<br>
+        ขอบคุณที่อยู่ด้วยกันมาตลอดถึงเค้าจะทำตัวไม่น่ารักแค่ไหนก็ยังอยู่รักเค้า<br>
+        ขอบคุณมากจริง ๆ ที่เธอยังอยู่กับเค้าจนวันนี้<br>
+        ขอโทษที่ในบางครั้งเค้าทำเธอเสียใจหรือเค้าเอาแต่ใจเกินไป แต่เค้าไม่เคยรักเกียร์น้อยลงเลยนะ<br>
+        เค้าดีใจมากกกกเเลยที่เค้ามีเกียร์ทุกวัน แค่มีเกียร์เป็นของขวัญให้เค้า เค้าก็โชคดีมาก ๆ เค้ายกให้ตัวเองโชคดีที่สุดในโลกเลยยย<br>
+        เค้าสัญญาว่าจะอยู่กับเกียร์ตลอดไปเลยยยย เค้ารักอ้วนนะ
+        </p>
+
+        <h2>รักเธอที่สุดในโล๊กกกกกกก 💗</h2>
+
+    </div>
+
+</div>
+
+<p>Made with love ♡</p>
+
+<script>
+
+// ตั้งรหัสผ่านตรงนี้
+const secretPassword = "0202";
+
+function openLetter() {
+    document.getElementById("passwordBox")
+    .classList.remove("hidden");
+}
+
+function checkPassword() {
+
+    let password =
+    document.getElementById("password").value;
+
+    if (password === secretPassword) {
+
+        document.getElementById("letter")
+        .classList.remove("hidden");
+
+        document.getElementById("passwordBox")
+        .classList.add("hidden");
+
+    } else {
+
+        document.getElementById("error")
+        .innerHTML = "รหัสไม่ถูกต้อง! ไม่รักเค้าแล้วใช่มั้ย💔";
+
+    }
+}
+
+</script>
+
+</body>
+</html>
